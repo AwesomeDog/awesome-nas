@@ -265,6 +265,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [TRaSH Guides](https://trash-guides.info/) — Hard-mode guides for Sonarr, Radarr and the rest of the \*arr stack.
 - [OpenZFS Documentation](https://openzfs.github.io/openzfs-docs/) — Admin and developer docs for OpenZFS on Linux and FreeBSD.
 - [mergerfs docs](https://github.com/trapexit/mergerfs) — Full documentation for pooling drives of mixed sizes without RAID.
+- [Beszel monitors your servers without the Prometheus homework](https://www.grep.tips/articles/beszel-server-monitoring) — How Beszel's hub-and-agent setup records CPU, disk, S.M.A.R.T. and per-container Docker history, and why the hub itself should be watched from a second host.
 
 # Books
 
