@@ -167,6 +167,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [RSSHub](https://github.com/DIYgod/RSSHub) — 🧡 Everything is RSSible.
 - [ntfy](https://github.com/binwiederhier/ntfy) — Send push notifications to your phone or desktop with a single HTTP PUT/POST; perfect for NAS job alerts.
 - [Gotify](https://github.com/gotify/server) — A simple server for sending and receiving real-time messages over WebSocket.
+- [WeChatNotify](https://github.com/ispace-top/WeChatNotify) — Lightweight HTTP relay that forwards NAS notifications (Synology, QNAP, …) to WeCom, DingTalk, Feishu, Telegram, Bark, PushDeer and ServerChan; Docker-ready with a web UI for configuration.
 
 # Education
 
