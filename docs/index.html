@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Awesome NAS - NAS OS, Self-Hosted Apps &amp; Homelab Resources</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"/>
+    <meta name="description"
+          content="A curated list of NAS operating systems, self-hosted media servers, backup and sync tools, Docker apps, storage and homelab resources for TrueNAS, Unraid, Synology and Proxmox.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
+    <meta name="author" content="AwesomeDog">
+    <meta name="keywords"
+          content="NAS, network attached storage, TrueNAS, Unraid, Synology, openmediavault, Proxmox, ZFS, self-hosted, homelab, Jellyfin, Docker, backup, data hoarding">
+    <link rel="canonical" href="https://awesomedog.github.io/awesome-nas/"/>
+
+    <!-- Open Graph / social preview -->
+    <meta property="og:type" content="website"/>
+    <meta property="og:site_name" content="Awesome NAS"/>
+    <meta property="og:title" content="Awesome NAS - NAS OS, Self-Hosted Apps &amp; Homelab Resources"/>
+    <meta property="og:description"
+          content="A curated list of NAS operating systems, self-hosted media servers, backup and sync tools, Docker apps and homelab resources."/>
+    <meta property="og:url" content="https://awesomedog.github.io/awesome-nas/"/>
+    <meta property="og:image" content="https://awesomedog.github.io/awesome-nas/og-image.png"/>
+    <meta property="og:image:width" content="1200"/>
+    <meta property="og:image:height" content="630"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+    <meta name="twitter:title" content="Awesome NAS - NAS OS, Self-Hosted Apps &amp; Homelab Resources"/>
+    <meta name="twitter:description"
+          content="A curated list of NAS operating systems, self-hosted apps, backup tools and homelab resources."/>
+    <meta name="twitter:image" content="https://awesomedog.github.io/awesome-nas/og-image.png"/>
+    <meta name="theme-color" content="#2563eb"/>
+
+    <!-- Active Theme Stylesheets -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify-darklight-theme@latest/dist/style.min.css">
+
+    <style>
+        :root {
+            --theme-color: #2563eb;
+        }
+
+        /* The banner pointing at this site only makes sense on GitHub. */
+        .github-only {
+            display: none !important;
+        }
+
+        .markdown-section {
+            max-width: 980px;
+            padding: 30px 40px;
+        }
+
+        table {
+            display: table !important;
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid #e5e7eb;
+            padding: 10px 14px;
+        }
+
+        td a {
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+<div id="app">Loading Awesome NAS...</div>
+<script>
+    window.$docsify = {
+        name: '🗄️ Awesome NAS',
+        repo: 'https://github.com/AwesomeDog/awesome-nas',
+
+        // GitHub Pages serves /docs as the site root, so the repo-root README.md is
+        // out of reach. Point docsify at the raw file on main instead; docsify returns
+        // an absolute basePath verbatim, so relative links resolve too.
+        basePath: 'https://raw.githubusercontent.com/AwesomeDog/awesome-nas/main/',
+
+        homepage: 'README.md',
+
+        loadSidebar: false,
+        subMaxLevel: 2,
+        auto2top: true,
+
+        // The README opens with a banner pointing at this site for a better reading
+        // experience. GitHub strips `class` attributes when it renders Markdown, so
+        // a CSS rule cannot hide it here — drop it from the source before rendering.
+        plugins: [
+            function (hook) {
+                hook.beforeEach(function (markdown) {
+                    return markdown.replace(
+                        /<p align="center" class="github-only">[\s\S]*?<\/p>\n?/g, ''
+                    );
+                });
+            }
+        ],
+
+        search: {
+            maxAge: 86400000,
+            paths: 'auto',
+            placeholder: '🔍 Search NAS apps, tools, categories...',
+            noData: 'No results found',
+            depth: 3
+        },
+
+        darklightTheme: {
+            siteFont: 'system-ui, -apple-system, Segoe UI, Roboto, sans-serif',
+            defaultTheme: 'dark'
+        }
+    }
+</script>
+
+<!-- Docsify Core Engine -->
+<script src="//cdn.jsdelivr.net/npm/docsify@4"></script>
+
+<!-- Built-in Search Plugin -->
+<script src="//cdn.jsdelivr.net/npm/docsify/lib/plugins/search.min.js"></script>
+
+<!-- Dark/Light Mode Switcher Plugin -->
+<script src="//cdn.jsdelivr.net/npm/docsify-darklight-theme@latest/dist/index.min.js"></script>
+
+<!-- One-click Code/Link Copy Button -->
+<script src="//cdn.jsdelivr.net/npm/docsify-copy-code/dist/docsify-copy-code.min.js"></script>
+</body>
+</html>
