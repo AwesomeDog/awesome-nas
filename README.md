@@ -4,9 +4,7 @@
 
 [![Stars](https://img.shields.io/github/stars/AwesomeDog/awesome-nas?style=flat-square)](https://github.com/AwesomeDog/awesome-nas/stargazers) [![Forks](https://img.shields.io/github/forks/AwesomeDog/awesome-nas?style=flat-square)](https://github.com/AwesomeDog/awesome-nas/network/members) [![Issues](https://img.shields.io/github/issues/AwesomeDog/awesome-nas?style=flat-square)](https://github.com/AwesomeDog/awesome-nas/issues) [![Pull Requests](https://img.shields.io/github/issues-pr/AwesomeDog/awesome-nas?style=flat-square)](https://github.com/AwesomeDog/awesome-nas/pulls) [![Contributors](https://img.shields.io/github/contributors/AwesomeDog/awesome-nas?style=flat-square)](https://github.com/AwesomeDog/awesome-nas/graphs/contributors) [![Last commit](https://img.shields.io/github/last-commit/AwesomeDog/awesome-nas?style=flat-square)](https://github.com/AwesomeDog/awesome-nas/commits/main) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/AwesomeDog/awesome-nas/pulls)
 
-<p align="center" class="github-only">
-  <b>Reading this on GitHub?</b> Try the <a href="https://awesomedog.github.io/awesome-nas/"><b>searchable web version</b></a> — full-text search, collapsible sections, and a light/dark theme toggle.
-</p>
+<p class="github-only"><b>Reading this on GitHub?</b> Try the <a href="https://awesomedog.github.io/awesome-nas/"><b>searchable web version</b></a> — full-text search, collapsible sections, and a light/dark theme toggle.</p>
 
 # Contents
 

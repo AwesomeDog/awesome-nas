@@ -90,7 +90,7 @@
             function (hook) {
                 hook.beforeEach(function (markdown) {
                     return markdown.replace(
-                        /<p align="center" class="github-only">[\s\S]*?<\/p>\n?/g, ''
+                        /<p[^>]*class="github-only"[^>]*>[\s\S]*?<\/p>\n?/g, ''
                     );
                 });
             }
