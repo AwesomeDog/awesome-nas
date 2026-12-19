@@ -236,6 +236,8 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [OliveTin](https://github.com/OliveTin/OliveTin) — Gives safe and simple access to predefined shell commands from a web interface.
 - [portainer](https://github.com/portainer/portainer) — Making Docker and Kubernetes management easy.
 - [Dockge](https://github.com/louislam/dockge) — A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack manager.
+- [Light Suite 4 Proxmox VE](https://github.com) - Simple web dashboard for a single Proxmox VE home server featuring ZFS & SMART monitoring, patch management, VM/LXC snapshots with rollback, and hardware control in a single dependency-free Python file.
+
 
 # Security & Identity
 
