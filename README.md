@@ -100,6 +100,7 @@ _Source:_ [Network-attached storage](https://en.wikipedia.org/wiki/Network-attac
 - [Nextcloud](https://github.com/nextcloud/server) — ☁️ A safe home for all your data: files, contacts, calendars and office documents with a huge app ecosystem.
 - [Seafile](https://github.com/haiwen/seafile) — High-performance file syncing and sharing with per-file encryption and library versioning.
 - [nodh](https://github.com/uttam-gelot/nodh) — Plain-file incremental backup CLI and desktop app with BLAKE3 verification, S3/R2 support, and offline search across unplugged drives.
+- [CryptoUpload](https://github.com/cryptoupload/CryptoUpload) — Encrypted backup and virtual drive for Windows and Linux; files are encrypted on your computer before upload to SFTP, WebDAV, S3-compatible storage or local disk, so a NAS only ever stores ciphertext. GPLv3, public beta, not independently audited.
 
 # File Access & Sharing
 
