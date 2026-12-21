@@ -215,6 +215,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [Pi-hole](https://github.com/pi-hole/pi-hole) — A black hole for Internet advertisements: network-level DNS ad blocking.
 - [Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer) — Self-hosted DNS server with ad blocking, DNS-over-HTTPS/TLS and a web console.
 - [rustdesk-server](https://github.com/rustdesk/rustdesk-server) — RustDesk Server Program: self-host the relay/signaling server for the open-source RustDesk remote desktop.
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) — Docker image (amd64/arm64) that collects public or your own HTTP/SOCKS proxies, checks each one against a site you choose and serves the working ones on one rotating HTTP/SOCKS5 port, with a REST API and Prometheus metrics.
 
 # Monitoring & Health
 
