@@ -201,6 +201,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [Frigate](https://github.com/blakeblackshear/frigate) — NVR with realtime local object detection for IP cameras; stores recordings on your NAS.
 - [Mealie](https://github.com/mealie-recipes/mealie) — Self hosted recipe manager and meal planner with a REST API and reactive frontend.
 - [grocy](https://github.com/grocy/grocy) — ERP beyond your fridge: web-based self-hosted groceries & household management solution.
+- [Thingport](https://github.com/Thingport/Thingport) — Self-hosted library for 3D print models: imports from MakerWorld, Printables, Thingiverse and other sites, keeps the files on your NAS even if the original disappears, and opens them in your slicer.
 
 # Network & Remote Access
 
