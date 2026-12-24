@@ -280,6 +280,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [Beszel monitors your servers without the Prometheus homework](https://www.grep.tips/articles/beszel-server-monitoring) — How Beszel's hub-and-agent setup records CPU, disk, S.M.A.R.T. and per-container Docker history, and why the hub itself should be watched from a second host.
 - [ZeroLog Firmware Index](https://firmware-index.zerolog.ch/) — Firmware release baselines, vendor security advisories, and CISA KEV status for NAS, storage, and UPS hardware (Synology, QNAP, TrueNAS, Supermicro, SSDs, UPSes), with a REST API and read-only MCP.
 - [Reaching a NAS or WireGuard server behind CGNAT](https://www.vpnsmith.com/en/blog/wireguard-behind-cgnat) - How to confirm your ISP puts you behind carrier-grade NAT (router WAN IP vs public IP), why port forwarding then does nothing, and the fixes that work: VPS relay, Tailscale/Headscale/NetBird mesh, IPv6, reverse tunnels.
+- [wg-easy admin password reset and ports, v15 and v14](https://wg.vpnsmith.com/wg-easy) - Locked out of a wg-easy container: the v15 `cli db:admin:reset` command (compose and docker run), why editing `INIT_PASSWORD` on an existing install changes nothing, the v14 `PASSWORD_HASH` bcrypt variable with its doubled `$` in compose files, and which ports (51820/udp, 51821/tcp) to open.
 
 # Books
 
