@@ -240,6 +240,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [portainer](https://github.com/portainer/portainer) — Making Docker and Kubernetes management easy.
 - [Dockge](https://github.com/louislam/dockge) — A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack manager.
 - [Clamshell](https://github.com/vidde7/clamshell) - Rust dashboard and Server/User mode controller for turning a Windows 11 laptop into a headless home server (with live telemetry, Docker/WSL2, services, terminal, and optional MCP control).
+- [Drydock](https://github.com/CodesWhat/drydock) — Watches running containers for image updates, with a web dashboard, approvals and rollback.
 
 # Security & Identity
 
