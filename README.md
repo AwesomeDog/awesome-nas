@@ -208,6 +208,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [Tailscale](https://github.com/tailscale/tailscale) — The easiest, most secure way to use WireGuard and 2FA; the standard way to reach your NAS from anywhere without opening ports.
 - [Headscale](https://github.com/juanfont/headscale) — An open source, self-hosted implementation of the Tailscale control server.
 - [NetBird](https://github.com/netbirdio/netbird) — Connect your devices, users and agents into a secure WireGuard-based overlay network with SSO.
+- [wgrest](https://github.com/suquant/wgrest) — A WireGuard server that you manage from a web page or a REST API; runs on Linux, also as a Docker container.
 - [frp](https://github.com/fatedier/frp) — A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.
 - [Zorven](https://github.com/tkodcumpeg4/zorven) — Self-hosted, open-source (AGPL-3.0) reverse proxy and CGNAT tunnel to expose local NAS services over HTTPS without port forwarding.
 - [Caddy](https://github.com/caddyserver/caddy) — Fast and extensible multi-platform web server with automatic HTTPS; the simplest reverse proxy for self-hosted apps.
