@@ -87,6 +87,7 @@ _Source:_ [Network-attached storage](https://en.wikipedia.org/wiki/Network-attac
 - [OutletPicks RAID Calculator](https://www.outletpicks.com/raid-calculator) — Usable space and drives that can fail for RAID 0/1/5/6/10, Synology SHR/SHR-2 and ZFS RAID-Z1/2/3, mixed drive sizes included, with the TiB figure the NAS displays and the cost per usable TB at current NAS drive prices.
 - [Tested Report NAS RAID Calculator](https://testedreport.com/tools/nas-raid-calculator) — Visual 2–8 bay planner for UGREEN NASync, Synology and TrueNAS: RAID 0/1/5/6/10 and ZFS RAIDZ usable space in TB and TiB, parity overhead, and estimated UPS runtime for the array.
 - [CheapVRAM](https://cheapvram.com) — Live shipped $/TB tracker for used 2.5"/3.5" SAS, SATA, and U.2 NVMe enterprise drives plus ECC server RAM across US, AU, and UK.
+- [gear.casa](https://gear.casa/storage) - Typical eBay asking price per TB for used SAS, SATA and NVMe drives, by size and type, plus HBAs and server RAM.
 - [ST1600FM0013 528-byte sector notes](https://github.com/nks-hub/st1600fm0013-528b-sectors) — Notes on used IBM-branded Seagate SAS SSDs formatted with 528-byte sectors: a non-destructive probe and `sg_format` reformat to 512 bytes, a Linux kernel patch for drives that refuse it, and a planned ZFS layout for them.
 
 # Backup & Sync
