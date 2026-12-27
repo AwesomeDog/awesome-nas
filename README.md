@@ -213,6 +213,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [Caddy](https://github.com/caddyserver/caddy) — Fast and extensible multi-platform web server with automatic HTTPS; the simplest reverse proxy for self-hosted apps.
 - [Traefik](https://github.com/traefik/traefik) — The cloud native application proxy with automatic service discovery from Docker labels.
 - [Nginx Proxy Manager](https://github.com/NginxProxyManager/nginx-proxy-manager) — Docker container for managing Nginx proxy hosts with a simple, powerful interface and free SSL.
+- [Viya](https://github.com/ringer520/viya-proxy) — Lightweight self-hosted web UI for Caddy (Go + SQLite + Vue 3, MIT) with reverse proxy, static sites (SPA), automatic ACME HTTP-01/DNS-01 TLS certificates, DDNS, and Layer-4 TCP/UDP port forwarding; runs via Docker, systemd, or OpenWrt.
 - [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome) — Network-wide ads & trackers blocking DNS server.
 - [Pi-hole](https://github.com/pi-hole/pi-hole) — A black hole for Internet advertisements: network-level DNS ad blocking.
 - [Technitium DNS Server](https://github.com/TechnitiumSoftware/DnsServer) — Self-hosted DNS server with ad blocking, DNS-over-HTTPS/TLS and a web console.
