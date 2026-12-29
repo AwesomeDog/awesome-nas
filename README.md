@@ -247,6 +247,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [Drydock](https://github.com/CodesWhat/drydock) — Watches running containers for image updates, with a web dashboard, approvals and rollback.
 - [HomeLab Monitor](https://github.com/SikamikanikoBG/homelab-monitor) — One page for a whole home lab and AI rig: per-GPU utilisation and VRAM, tokens per second, power cost, containers and disks over SSH, plus a read-only MCP endpoint for AI agents.
 - [MOTSELL Compose Check](https://github.com/motsell/compose-check) - Offline Docker Compose migration checklist and normalized JSON comparison CLI for catching volume prefix, bind-mount, and port changes before moving hosts.
+- [TidyHome](https://github.com/morgunovtech/tidyhome) — Adds disk health, UPS, backup, network and "safe to restart" to the stock ZimaOS home screen, in one grid with the apps.
 
 # Security & Identity
 
