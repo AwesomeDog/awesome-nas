@@ -141,6 +141,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [Lidarr](https://github.com/Lidarr/Lidarr) — Looks and smells like Sonarr, but made for music.
 - [Bazarr](https://github.com/morpheus65535/bazarr) — Companion to Sonarr and Radarr that manages and downloads subtitles.
 - [Seerr](https://github.com/seerr-team/seerr) — Open-source media request and discovery manager for Jellyfin, Plex and Emby.
+- [Mediarr](https://github.com/boscovn/mediarr) — Single-binary Rust media manager and request portal replacing Radarr, Sonarr, and Seerr with embedded SQLite, a declarative `config.toml`, Prowlarr torrent release scoring, qBittorrent download tracking, and automatic hardlink importing for Jellyfin/Plex.
 - [Auto_Bangumi](https://github.com/EstrellaXD/Auto_Bangumi) — AutoBangumi: fully automated anime (追番) download and organisation tool.
 
 # Download
