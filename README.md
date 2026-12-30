@@ -270,6 +270,7 @@ _Note:_ Emby is intentionally not listed. Its GitHub repository has been dormant
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) — Full-stack local AI app: chat with your documents with RAG, agents and no data leaving your machine.
 - [Soma](https://github.com/AwesomeDog/soma) — Local-first semantic search engine for your files: hybrid BM25 + vector + HyDE search over documents, PDFs, images, audio and video. Runs 100% offline as a single binary with CLI, web UI and HTTP API — a good fit for making a large NAS archive searchable in plain language.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper) — Faster Whisper speech-to-text transcription with CTranslate2; great for transcribing your media library.
+- [Trace Engine](https://github.com/YourTraceApps/trace-engine) — Connects a Linux server with your other computers, so it can run AI models and apps for them and share a folder they open like a drive.
 
 # Dev & Coding
 
